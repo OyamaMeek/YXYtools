@@ -5,7 +5,12 @@
     "yuan": "142.84",
     "observed_at": "2026-11-29T00:01:57.389543+08:00"
   },
-  "failure": null,
+  "failure": {
+    "kind": "query",
+    "count": 1,
+    "since": "2026-11-29T11:54:31.822672+08:00",
+    "alerted": false
+  },
   "pending": [],
   "sent": [
     {

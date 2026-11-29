@@ -3,14 +3,9 @@
   "identity": "369604ac254790b7e255a656ac5f94870c0314946f58e77cbf960202197bb0d1",
   "baseline": {
     "yuan": "142.84",
-    "observed_at": "2026-11-29T00:01:57.389543+08:00"
+    "observed_at": "2026-11-29T14:25:55.389900+08:00"
   },
-  "failure": {
-    "kind": "query",
-    "count": 1,
-    "since": "2026-11-29T11:54:31.822672+08:00",
-    "alerted": false
-  },
+  "failure": null,
   "pending": [],
   "sent": [
     {
